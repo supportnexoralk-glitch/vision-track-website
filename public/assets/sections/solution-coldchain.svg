@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#0f1a24"/>
+  <circle cx="120" cy="80" r="90" fill="#38BDF8" opacity=".12"/>
+  <!-- shelves -->
+  <g stroke="#334155" stroke-width="6">
+    <path d="M80 100h200M80 160h200M80 220h200M80 280h200"/>
+    <path d="M100 90v200M260 90v200"/>
+  </g>
+  <g fill="#67E8F9" opacity=".5">
+    <rect x="120" y="110" width="40" height="30" rx="4"/>
+    <rect x="180" y="170" width="40" height="30" rx="4"/>
+    <rect x="130" y="230" width="40" height="30" rx="4"/>
+  </g>
+  <!-- laptop -->
+  <rect x="340" y="120" width="220" height="140" rx="10" fill="#151c2b" stroke="#38BDF8" stroke-width="3"/>
+  <rect x="354" y="134" width="192" height="100" rx="4" fill="#0c111b"/>
+  <path d="M370 210 C400 160 430 200 460 170 S520 150 530 190" stroke="#67E8F9" stroke-width="3" fill="none"/>
+  <text x="450" y="155" text-anchor="middle" fill="#94A3B8" font-family="Arial" font-size="12">TEMP 2.4°C</text>
+  <path d="M330 270h240" stroke="#1e293b" stroke-width="16" stroke-linecap="round"/>
+</svg>

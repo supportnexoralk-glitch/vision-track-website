@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#151c2b"/><stop offset="1" stop-color="#0c111b"/>
+    </linearGradient>
+    <linearGradient id="g" x1="120" y1="40" x2="520" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A78BFA"/><stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <circle cx="480" cy="90" r="90" fill="#8B6CF0" opacity=".18"/>
+  <circle cx="140" cy="280" r="70" fill="#2DD4BF" opacity=".12"/>
+  <!-- phone -->
+  <rect x="250" y="70" width="140" height="240" rx="22" fill="#1b2436" stroke="url(#g)" stroke-width="3"/>
+  <rect x="262" y="92" width="116" height="180" rx="8" fill="#0c111b"/>
+  <circle cx="320" cy="160" r="34" fill="none" stroke="#A78BFA" stroke-width="3" stroke-dasharray="6 6"/>
+  <circle cx="320" cy="160" r="8" fill="#2DD4BF"/>
+  <path d="M320 168v48" stroke="#8B6CF0" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="320" cy="290" r="8" fill="#334155"/>
+  <!-- people pins -->
+  <g fill="#C4B5FD">
+    <circle cx="180" cy="120" r="10"/><path d="M180 132c-14 8-22 20-22 34h44c0-14-8-26-22-34z"/>
+    <circle cx="460" cy="200" r="10"/><path d="M460 212c-14 8-22 20-22 34h44c0-14-8-26-22-34z"/>
+  </g>
+</svg>

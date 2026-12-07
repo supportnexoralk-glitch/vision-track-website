@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" fill="none">
+  <defs>
+    <linearGradient id="screen" x1="120" y1="40" x2="780" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1e293b"/><stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="map" x1="280" y1="120" x2="720" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1e3a5f"/><stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <!-- laptop body -->
+  <rect x="70" y="36" width="760" height="430" rx="18" fill="#111827"/>
+  <rect x="90" y="56" width="720" height="390" rx="8" fill="url(#screen)"/>
+  <!-- top bar -->
+  <rect x="90" y="56" width="720" height="36" fill="#0b1220"/>
+  <text x="110" y="80" fill="#e2e8f0" font-family="Arial" font-size="13" font-weight="700">Fleet Overview</text>
+  <rect x="520" y="66" width="160" height="16" rx="8" fill="#1e293b"/>
+  <!-- sidebar -->
+  <rect x="90" y="92" width="72" height="354" fill="#0b1220"/>
+  <g fill="#64748b">
+    <rect x="112" y="118" width="28" height="8" rx="2"/>
+    <rect x="112" y="148" width="28" height="8" rx="2"/>
+    <rect x="112" y="178" width="28" height="8" rx="2"/>
+    <rect x="112" y="208" width="28" height="8" rx="2"/>
+  </g>
+  <rect x="108" y="112" width="36" height="20" rx="4" fill="#8b6cf0" opacity=".35"/>
+  <!-- KPI cards -->
+  <g font-family="Arial">
+    <rect x="180" y="110" width="140" height="58" rx="8" fill="#111827" stroke="#334155"/>
+    <text x="192" y="130" fill="#94a3b8" font-size="10">Total Vehicles</text>
+    <text x="192" y="152" fill="#f8fafc" font-size="20" font-weight="700">48</text>
+    <rect x="334" y="110" width="140" height="58" rx="8" fill="#111827" stroke="#334155"/>
+    <text x="346" y="130" fill="#94a3b8" font-size="10">Vehicles Online</text>
+    <text x="346" y="152" fill="#2dd4bf" font-size="20" font-weight="700">46</text>
+    <rect x="488" y="110" width="150" height="58" rx="8" fill="#111827" stroke="#334155"/>
+    <text x="500" y="130" fill="#94a3b8" font-size="10">Total Distance</text>
+    <text x="500" y="152" fill="#f8fafc" font-size="18" font-weight="700">12,428 km</text>
+    <rect x="652" y="110" width="140" height="58" rx="8" fill="#111827" stroke="#334155"/>
+    <text x="664" y="130" fill="#94a3b8" font-size="10">Avg Fuel</text>
+    <text x="664" y="152" fill="#f8fafc" font-size="18" font-weight="700">8.4 L</text>
+  </g>
+  <!-- map -->
+  <rect x="180" y="184" width="430" height="240" rx="10" fill="url(#map)"/>
+  <path d="M220 360 C280 300 340 340 400 280 S520 240 580 300" stroke="#a78bfa" stroke-width="3" stroke-dasharray="8 8" fill="none"/>
+  <circle cx="400" cy="280" r="8" fill="#2dd4bf"/>
+  <circle cx="280" cy="320" r="6" fill="#8b6cf0"/>
+  <circle cx="520" cy="260" r="6" fill="#f59e0b"/>
+  <!-- side widgets -->
+  <rect x="626" y="184" width="166" height="110" rx="10" fill="#111827" stroke="#334155"/>
+  <text x="640" y="208" fill="#e2e8f0" font-size="11" font-family="Arial" font-weight="700">Route Replay</text>
+  <path d="M640 250 C670 230 690 260 720 235 S760 250 780 240" stroke="#67e8f9" stroke-width="2" fill="none"/>
+  <rect x="626" y="310" width="166" height="114" rx="10" fill="#111827" stroke="#334155"/>
+  <text x="640" y="334" fill="#e2e8f0" font-size="11" font-family="Arial" font-weight="700">Fuel Usage</text>
+  <rect x="650" y="360" width="18" height="40" fill="#8b6cf0" rx="2"/>
+  <rect x="678" y="348" width="18" height="52" fill="#a78bfa" rx="2"/>
+  <rect x="706" y="356" width="18" height="44" fill="#2dd4bf" rx="2"/>
+  <rect x="734" y="340" width="18" height="60" fill="#67e8f9" rx="2"/>
+  <!-- laptop base -->
+  <path d="M40 466h820l-30 28H70z" fill="#1f2937"/>
+  <rect x="30" y="492" width="840" height="14" rx="4" fill="#0f172a"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" fill="none" role="img" aria-label="Vision Track GPS">
+  <defs>
+    <linearGradient id="g" x1="60" y1="10" x2="280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3E8FF"/>
+      <stop offset="35%" stop-color="#C4B5FD"/>
+      <stop offset="100%" stop-color="#8B6CF0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- italic slant group -->
+  <g transform="translate(40 20) skewX(-12)" font-family="Arial Black, Impact, Haettenschweiler, sans-serif" font-weight="900">
+    <!-- VISION -->
+    <text x="0" y="130" font-size="118" letter-spacing="-3" fill="url(#g)">VISI</text>
+
+    <!-- pin replacing O -->
+    <g transform="translate(268 28)">
+      <path fill="url(#g)" d="M55 8c-26 0-47 20-47 47 0 34 47 98 47 98s47-64 47-98c0-27-21-47-47-47z"/>
+      <circle cx="55" cy="52" r="17" fill="#0C111B"/>
+      <circle cx="55" cy="52" r="8.5" fill="#2DD4BF"/>
+    </g>
+
+    <text x="392" y="130" font-size="118" letter-spacing="-3" fill="url(#g)">N</text>
+
+    <!-- TRACK -->
+    <text x="70" y="255" font-size="118" letter-spacing="-3" fill="url(#g)">TRACK</text>
+
+    <!-- signal arcs above K -->
+    <g transform="translate(545 145)" fill="none" stroke="url(#g)" stroke-width="11" stroke-linecap="round">
+      <path d="M4 52c18-14 18-40 0-54"/>
+      <path d="M24 66c32-22 32-64 0-88"/>
+      <path d="M44 80c46-30 46-92 0-124"/>
+    </g>
+
+    <!-- GPS -->
+    <text x="455" y="310" font-size="44" letter-spacing="4" fill="#5EEAD4">GPS</text>
+  </g>
+</svg>

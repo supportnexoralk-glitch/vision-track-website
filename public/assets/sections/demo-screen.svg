@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#0b1220"/>
+  <rect width="800" height="40" fill="#070d18"/>
+  <text x="20" y="26" fill="#e2e8f0" font-family="Arial" font-size="14" font-weight="700">Vision Track · Fleet Overview</text>
+  <rect x="520" y="12" width="160" height="16" rx="8" fill="#1e293b"/>
+  <rect x="700" y="12" width="16" height="16" rx="4" fill="#334155"/>
+  <rect x="726" y="12" width="16" height="16" rx="4" fill="#334155"/>
+  <rect x="752" y="12" width="16" height="16" rx="4" fill="#334155"/>
+  <rect y="40" width="70" height="460" fill="#070d18"/>
+  <g fill="#475569">
+    <rect x="20" y="70" width="30" height="8" rx="2"/>
+    <rect x="20" y="100" width="30" height="8" rx="2"/>
+    <rect x="20" y="130" width="30" height="8" rx="2"/>
+    <rect x="20" y="160" width="30" height="8" rx="2"/>
+    <rect x="20" y="190" width="30" height="8" rx="2"/>
+  </g>
+  <rect x="16" y="64" width="38" height="20" rx="4" fill="#8b6cf0" opacity=".4"/>
+  <g font-family="Arial">
+    <rect x="90" y="58" width="150" height="64" rx="10" fill="#111827" stroke="#334155"/>
+    <text x="104" y="80" fill="#94a3b8" font-size="11">Total Vehicles</text>
+    <text x="104" y="106" fill="#f8fafc" font-size="24" font-weight="700">48</text>
+    <rect x="256" y="58" width="150" height="64" rx="10" fill="#111827" stroke="#334155"/>
+    <text x="270" y="80" fill="#94a3b8" font-size="11">Vehicles Online</text>
+    <text x="270" y="106" fill="#2dd4bf" font-size="24" font-weight="700">46</text>
+    <rect x="422" y="58" width="160" height="64" rx="10" fill="#111827" stroke="#334155"/>
+    <text x="436" y="80" fill="#94a3b8" font-size="11">Total Distance</text>
+    <text x="436" y="106" fill="#f8fafc" font-size="20" font-weight="700">12,428 km</text>
+    <rect x="598" y="58" width="170" height="64" rx="10" fill="#111827" stroke="#334155"/>
+    <text x="612" y="80" fill="#94a3b8" font-size="11">Avg Fuel</text>
+    <text x="612" y="106" fill="#f8fafc" font-size="20" font-weight="700">8.4 L/100km</text>
+  </g>
+  <rect x="90" y="140" width="470" height="320" rx="12" fill="#132033"/>
+  <path d="M130 380 C200 300 280 350 360 260 S520 220 520 300" stroke="#a78bfa" stroke-width="3" stroke-dasharray="10 9" fill="none"/>
+  <circle cx="360" cy="260" r="9" fill="#2dd4bf"/>
+  <circle cx="220" cy="340" r="7" fill="#8b6cf0"/>
+  <circle cx="470" cy="240" r="7" fill="#f59e0b"/>
+  <rect x="580" y="140" width="188" height="140" rx="12" fill="#111827" stroke="#334155"/>
+  <text x="596" y="168" fill="#e2e8f0" font-size="13" font-family="Arial" font-weight="700">Route Replay</text>
+  <path d="M600 230 C640 200 670 250 710 210 S760 230 750 250" stroke="#67e8f9" stroke-width="2.5" fill="none"/>
+  <rect x="580" y="300" width="188" height="160" rx="12" fill="#111827" stroke="#334155"/>
+  <text x="596" y="328" fill="#e2e8f0" font-size="13" font-family="Arial" font-weight="700">Fuel Usage</text>
+  <rect x="610" y="380" width="22" height="50" rx="3" fill="#8b6cf0"/>
+  <rect x="645" y="360" width="22" height="70" rx="3" fill="#a78bfa"/>
+  <rect x="680" y="370" width="22" height="60" rx="3" fill="#2dd4bf"/>
+  <rect x="715" y="350" width="22" height="80" rx="3" fill="#67e8f9"/>
+</svg>

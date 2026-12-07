@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#0f1624"/>
+  <rect x="120" y="90" width="180" height="120" rx="12" fill="#1b2436" stroke="#A78BFA" stroke-width="3"/>
+  <rect x="340" y="70" width="180" height="160" rx="12" fill="#151c2b" stroke="#2DD4BF" stroke-width="3"/>
+  <circle cx="210" cy="150" r="24" fill="#8B6CF0"/>
+  <path d="M370 120h120M370 150h90M370 180h110" stroke="#64748B" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="430" cy="250" r="8" fill="#22C55E"/>
+  <text x="450" y="256" fill="#94A3B8" font-family="Arial" font-size="14">GO LIVE</text>
+</svg>

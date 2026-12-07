@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <rect width="640" height="480" rx="24" fill="#151c2b"/>
+  <circle cx="480" cy="100" r="120" fill="#8B6CF0" opacity=".15"/>
+  <g>
+    <circle cx="200" cy="180" r="26" fill="#C4B5FD"/>
+    <circle cx="280" cy="160" r="30" fill="#A78BFA"/>
+    <circle cx="360" cy="190" r="26" fill="#8B6CF0"/>
+    <rect x="170" y="220" width="220" height="90" rx="16" fill="#1b2436" stroke="#334155" stroke-width="3"/>
+  </g>
+  <rect x="400" y="140" width="160" height="70" rx="14" fill="#0c111b" stroke="#22C55E" stroke-width="2"/>
+  <text x="480" y="170" text-anchor="middle" fill="#22C55E" font-family="Arial" font-size="22" font-weight="800">25%</text>
+  <text x="480" y="192" text-anchor="middle" fill="#94A3B8" font-family="Arial" font-size="12">Fuel Savings</text>
+  <rect x="400" y="230" width="160" height="70" rx="14" fill="#0c111b" stroke="#38BDF8" stroke-width="2"/>
+  <text x="480" y="260" text-anchor="middle" fill="#38BDF8" font-family="Arial" font-size="22" font-weight="800">40%</text>
+  <text x="480" y="282" text-anchor="middle" fill="#94A3B8" font-family="Arial" font-size="12">Less Downtime</text>
+  <rect x="400" y="320" width="160" height="70" rx="14" fill="#0c111b" stroke="#A78BFA" stroke-width="2"/>
+  <text x="480" y="350" text-anchor="middle" fill="#A78BFA" font-family="Arial" font-size="22" font-weight="800">99.9%</text>
+  <text x="480" y="372" text-anchor="middle" fill="#94A3B8" font-family="Arial" font-size="12">Uptime</text>
+</svg>

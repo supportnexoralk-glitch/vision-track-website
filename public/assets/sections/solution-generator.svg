@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#121826"/>
+  <circle cx="520" cy="80" r="100" fill="#FBBF24" opacity=".1"/>
+  <!-- generator body -->
+  <rect x="150" y="120" width="240" height="150" rx="16" fill="#1e293b" stroke="#FBBF24" stroke-width="3"/>
+  <rect x="170" y="145" width="90" height="55" rx="8" fill="#0f172a"/>
+  <circle cx="215" cy="172" r="16" fill="none" stroke="#FBBF24" stroke-width="4"/>
+  <path d="M215 156v32M199 172h32" stroke="#FBBF24" stroke-width="3"/>
+  <rect x="280" y="150" width="90" height="18" rx="4" fill="#334155"/>
+  <rect x="280" y="180" width="70" height="18" rx="4" fill="#334155"/>
+  <rect x="190" y="230" width="160" height="20" rx="4" fill="#475569"/>
+  <!-- tablet -->
+  <rect x="420" y="130" width="120" height="160" rx="14" fill="#151c2b" stroke="#A78BFA" stroke-width="3"/>
+  <rect x="434" y="148" width="92" height="110" rx="6" fill="#0c111b"/>
+  <path d="M450 220h60" stroke="#22C55E" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="480" cy="180" r="18" fill="none" stroke="#A78BFA" stroke-width="3"/>
+  <circle cx="480" cy="180" r="5" fill="#2DD4BF"/>
+</svg>

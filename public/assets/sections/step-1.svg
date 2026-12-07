@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#0f1624"/>
+  <rect x="180" y="80" width="280" height="180" rx="16" fill="#1b2436" stroke="#A78BFA" stroke-width="3"/>
+  <circle cx="260" cy="160" r="28" fill="#C4B5FD"/>
+  <circle cx="380" cy="150" r="34" fill="#8B6CF0"/>
+  <rect x="220" y="210" width="200" height="14" rx="4" fill="#334155"/>
+  <rect x="250" y="280" width="140" height="28" rx="14" fill="#8B6CF0"/>
+  <text x="320" y="300" text-anchor="middle" fill="#fff" font-family="Arial" font-size="14" font-weight="700">CONNECT</text>
+</svg>
